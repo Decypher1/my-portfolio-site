@@ -1,211 +1,190 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Martins Umekwe | Cloud & DevOps Portfolio</title>
-    <meta
-      name="description"
-      content="Cloud Engineering and DevOps portfolio featuring CI/CD, infrastructure automation, Kubernetes, Docker, AWS, Terraform, and Ansible projects."
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Home">
-        <img src="assets/logo.png" alt="Martins Umekwe" />
-      </a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#profile">Profile</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martins Umekwe — Cloud and DevOps Engineer</title>
+<meta name="description" content="Martins Umekwe builds AWS infrastructure with Terraform, Kubernetes and GitHub Actions. Portfolio of cloud and DevOps projects.">
+<meta property="og:title" content="Martins Umekwe — Cloud and DevOps Engineer">
+<meta property="og:description" content="AWS infrastructure as code, Kubernetes platforms and CI/CD pipelines.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/martins-umekwe.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <main id="top">
-      <section class="hero" aria-label="Introduction">
-        <div class="hero-content">
-          <p class="eyebrow">Cloud Engineering / DevOps</p>
-          <h1>Martins Umekwe</h1>
-          <p class="hero-copy">
-            I build automated, secure, and reliable cloud delivery systems with
-            AWS, Terraform, Ansible, Docker, Kubernetes, GitHub Actions, and the
-            AWS CLI.
-          </p>
-          <div class="hero-actions" aria-label="Portfolio links">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a class="button secondary" href="https://github.com/decypher1">GitHub</a>
-            <a class="button secondary" href="https://linkedin.com/in/martinsumekwe">LinkedIn</a>
-          </div>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Martins Umekwe, home"><img src="assets/logo-mark.png" alt="" width="34" height="34">Martins Umekwe</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a class="navcta" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <div class="intro-row">
+          <img class="portrait" src="assets/martins-umekwe.jpg" alt="Martins Umekwe" width="96" height="96">
+          <p class="status">Open to cloud and DevOps roles</p>
         </div>
-        <aside class="hero-panel" aria-label="DevOps focus areas">
-          <img class="hero-image" src="assets/hero-workspace.png" alt="" />
-          <div class="focus-list">
-            <div>
-              <span>01</span>
-              <strong>Infrastructure as Code</strong>
-            </div>
-            <div>
-              <span>02</span>
-              <strong>CI/CD Automation</strong>
-            </div>
-            <div>
-              <span>03</span>
-              <strong>Secure Cloud Deployments</strong>
-            </div>
-          </div>
+        <h1>Martins Umekwe<span>Cloud and DevOps Engineer</span></h1>
+        <p class="lede">I build AWS infrastructure in Terraform, run workloads on Kubernetes, and ship it all through GitHub Actions pipelines, so environments are repeatable, secure and easy to tear down and rebuild.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">See my projects</a>
+          <a class="btn ghost" href="https://github.com/Decypher1" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/martinsumekwe" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+
+      <figure class="column" aria-label="The layers of the stack I work with">
+        <ol class="strata">
+          <li><strong>Delivery</strong><small>GitHub Actions, CI/CD</small></li>
+          <li><strong>Observability</strong><small>CloudWatch, Fluent Bit</small></li>
+          <li><strong>Workloads</strong><small>Kubernetes, EKS, Docker</small></li>
+          <li><strong>Data</strong><small>RDS, DynamoDB, ElastiCache</small></li>
+          <li><strong>Network</strong><small>VPC, subnets, ALB, CloudFront</small></li>
+          <li><strong>Foundation</strong><small>Terraform, IAM, Secrets Manager</small></li>
+        </ol>
+        <figcaption>Trained as a geologist, I still think in layers. Each layer of the stack rests on the one beneath it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Projects</h2>
+        <p>Three end-to-end builds on AWS and Kubernetes. Each repository has the code, the architecture and the steps to reproduce it.</p>
+      </div>
+
+      <article class="project">
+        <aside>
+          <h3>Project Bedrock</h3>
+          <a class="repo" href="https://github.com/Decypher1/project-bedrock" target="_blank" rel="noopener">View the repository</a>
+          <ul class="tags"><li>Terraform</li><li>Amazon EKS</li><li>Lambda</li><li>Bedrock</li><li>GitHub Actions</li></ul>
         </aside>
-      </section>
-
-      <section id="profile" class="section intro" aria-label="Profile summary">
         <div>
-          <p class="section-kicker">Profile</p>
-          <h2>Cloud infrastructure, deployment automation, and operational discipline.</h2>
+          <p class="summary">A cloud-native retail platform on AWS: five microservices on Amazon EKS, managed databases, an event-driven serverless pipeline and AI product features through Amazon Bedrock. All of it is provisioned with modular Terraform.</p>
+          <ul class="flow" aria-label="Request path">
+            <li>VPC across 2 AZs</li><li>EKS cluster</li><li>UI, catalog, cart, checkout, orders</li><li>RDS and DynamoDB</li>
+          </ul>
+          <dl class="facts">
+            <div><dt>Infrastructure</dt><dd>Custom VPC with public and private subnets, NAT gateway, and Terraform modules for VPC, EKS, RDS, DynamoDB and Secrets Manager.</dd></div>
+            <div><dt>Data</dt><dd>RDS MySQL for the catalog, RDS PostgreSQL for orders and DynamoDB for the cart, each sized to its access pattern.</dd></div>
+            <div><dt>Security</dt><dd>Database passwords live in Secrets Manager. Nothing is hardcoded in Terraform or application code.</dd></div>
+            <div><dt>Observability</dt><dd>CloudWatch Container Insights, Fluent Bit log shipping and EKS control plane logging.</dd></div>
+          </dl>
         </div>
-        <p>
-          I am targeting Cloud Engineering and DevOps roles where I can help teams
-          ship applications faster and operate them more confidently. My work
-          focuses on infrastructure as code, CI/CD workflows, containerized
-          deployments, server hardening, and practical AWS operations.
-        </p>
-      </section>
+      </article>
 
-      <section class="section metrics" aria-label="Highlights">
-        <div class="metric">
-          <span>IaC</span>
-          <strong>Terraform + Ansible</strong>
-        </div>
-        <div class="metric">
-          <span>Delivery</span>
-          <strong>GitHub Actions CI/CD</strong>
-        </div>
-        <div class="metric">
-          <span>Cloud</span>
-          <strong>AWS + AWS CLI</strong>
-        </div>
-        <div class="metric">
-          <span>Containers</span>
-          <strong>Docker + Kubernetes</strong>
-        </div>
-      </section>
-
-      <section id="projects" class="section" aria-label="Selected projects">
-        <div class="section-heading">
-          <p class="section-kicker">Selected Work</p>
-          <h2>Projects built around real DevOps workflows.</h2>
-          <p>
-            A concise view of the systems, automation, and deployment work I am
-            building experience around.
-          </p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-meta">
-              <span>CI/CD</span>
-              <span>GitHub Actions</span>
-            </div>
-            <h3>Automated CI/CD Pipeline</h3>
-            <p>
-              Designed a pipeline that validates code, builds application
-              artifacts, and deploys changes through an automated delivery flow.
-            </p>
-            <ul>
-              <li>Automated build and deployment steps with GitHub Actions.</li>
-              <li>Improved release consistency by reducing manual deployment work.</li>
-              <li>Structured the workflow for repeatable testing and promotion.</li>
-            </ul>
-            <a href="https://github.com/Decypher1/project-bedrock" aria-label="View CI/CD project on GitHub">
-              View repository
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">
-              <span>Infrastructure</span>
-              <span>AWS</span>
-            </div>
-            <h3>Remote Server Deployment and Hardening</h3>
-            <p>
-              Deployed applications on remote servers and applied practical
-              security controls for safer production-style operations.
-            </p>
-            <ul>
-              <li>Provisioned and configured remote application environments.</li>
-              <li>Secured server access and reduced exposed attack surface.</li>
-              <li>Documented deployment steps for repeatability and handoff.</li>
-            </ul>
-            <a href="https://github.com/Decypher1/starttech-infra" aria-label="View deployment project on GitHub">
-              View repository
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">
-              <span>Containers</span>
-              <span>Kubernetes</span>
-            </div>
-            <h3>Containerized Application Platform</h3>
-            <p>
-              Packaged applications with Docker and explored orchestration
-              patterns with Kubernetes for scalable, portable deployments.
-            </p>
-            <ul>
-              <li>Built Docker images for consistent local and server runtime.</li>
-              <li>Managed Kubernetes manifests for application deployment.</li>
-              <li>Used cloud and CLI tooling to operate deployment workflows.</li>
-            </ul>
-            <a href="https://github.com/Decypher1/much-to-do" aria-label="View container project on GitHub">
-              View repository
-            </a>
-          </article>
-        </div>
-      </section>
-
-      <section id="skills" class="section skills" aria-label="Technical skills">
-        <div class="section-heading">
-          <p class="section-kicker">Toolbox</p>
-          <h2>Technical skills recruiters can scan quickly.</h2>
-          <p>
-            Tools and practices I use across provisioning, deployment,
-            containerization, and cloud operations.
-          </p>
-        </div>
-        <div class="skill-groups">
-          <div>
-            <h3>Cloud</h3>
-            <p>AWS, AWS CLI, compute, networking, IAM fundamentals, server operations</p>
-          </div>
-          <div>
-            <h3>Automation</h3>
-            <p>Terraform, Ansible, infrastructure as code, configuration management</p>
-          </div>
-          <div>
-            <h3>Delivery</h3>
-            <p>GitHub Actions, CI/CD pipelines, build automation, deployment workflows</p>
-          </div>
-          <div>
-            <h3>Containers</h3>
-            <p>Docker, Kubernetes, container packaging, orchestration basics</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact" aria-label="Contact">
+      <article class="project">
+        <aside>
+          <h3>StartTech infrastructure</h3>
+          <a class="repo" href="https://github.com/Decypher1/starttech-infra" target="_blank" rel="noopener">View the repository</a>
+          <ul class="tags"><li>Terraform</li><li>EC2 Auto Scaling</li><li>CloudFront</li><li>ECR</li><li>GitHub Actions</li></ul>
+        </aside>
         <div>
-          <p class="section-kicker">Contact</p>
-          <h2>Open to Cloud Engineering and DevOps opportunities.</h2>
-          <p>
-            I am interested in roles where I can contribute to automation,
-            infrastructure reliability, and secure application delivery.
-          </p>
+          <p class="summary">Production-style hosting for a full-stack app. The frontend is served from S3 through CloudFront, and the backend runs on EC2 in an auto scaling group behind a load balancer. A push to GitHub plans and applies the Terraform.</p>
+          <ul class="flow" aria-label="Deployment workflow">
+            <li>git push</li><li>GitHub Actions</li><li>terraform plan and apply</li><li>App pipelines deploy</li>
+          </ul>
+          <dl class="facts">
+            <div><dt>Compute</dt><dd>Application Load Balancer in front of an EC2 auto scaling group, with container images stored in ECR.</dd></div>
+            <div><dt>Frontend</dt><dd>Static site in S3, delivered globally through a CloudFront distribution.</dd></div>
+            <div><dt>Security</dt><dd>Least-privilege IAM roles, tight security groups, and Redis ElastiCache kept in private subnets.</dd></div>
+            <div><dt>Operations</dt><dd>Centralised CloudWatch logs. Terraform outputs expose the ALB DNS, ECR URL and CloudFront ID to the app pipelines.</dd></div>
+          </dl>
         </div>
-        <div class="contact-links">
-          <a href="mailto:mumekwe2@gmail.com">Email</a>
-          <a href="https://github.com/decypher1">GitHub</a>
-          <a href="https://linkedin.com/in/martinsumekwe">LinkedIn</a>
+      </article>
+
+      <article class="project">
+        <aside>
+          <h3>MuchToDo on Kubernetes</h3>
+          <a class="repo" href="https://github.com/Decypher1/much-to-do" target="_blank" rel="noopener">View the repository</a>
+          <ul class="tags"><li>Docker</li><li>Docker Compose</li><li>Kubernetes</li><li>NGINX Ingress</li><li>Go</li></ul>
+        </aside>
+        <div>
+          <p class="summary">Containerised a Go task-management API and deployed it two ways: a multi-service Docker Compose stack for local work, and a Kubernetes deployment on Kind exposed through NGINX Ingress.</p>
+          <ul class="flow" aria-label="Deployment path">
+            <li>Dockerfile</li><li>Compose stack</li><li>Kind cluster</li><li>Ingress</li>
+          </ul>
+          <dl class="facts">
+            <div><dt>Containers</dt><dd>Go (Gin) backend, MongoDB, Redis and admin UIs running together under Docker Compose.</dd></div>
+            <div><dt>Kubernetes</dt><dd>Deployment and Service manifests for the API and MongoDB, applied to a Kind cluster.</dd></div>
+            <div><dt>Exposure</dt><dd>Reachable through NodePort or an NGINX Ingress host rule.</dd></div>
+            <div><dt>Evidence</dt><dd>Each stage is recorded with screenshots in the repository, from build through to a live request.</dd></div>
+          </dl>
         </div>
-      </section>
-    </main>
-  </body>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Skills</h2>
+        <p>The tools I use day to day, grouped by the job they do.</p>
+      </div>
+      <div class="toolbox">
+        <div><h3>Cloud</h3><p>AWS: VPC, EC2, EKS, Lambda, S3, CloudFront, RDS, DynamoDB, ElastiCache, IAM, Secrets Manager, ECR. AWS CLI.</p></div>
+        <div><h3>Infrastructure as code</h3><p>Terraform with reusable modules and remote state. Ansible for server configuration.</p></div>
+        <div><h3>CI/CD</h3><p>GitHub Actions workflows that validate, build, push images and apply infrastructure changes.</p></div>
+        <div><h3>Containers</h3><p>Docker, Docker Compose, Kubernetes (EKS and Kind), manifests, Services and Ingress.</p></div>
+        <div><h3>Observability</h3><p>CloudWatch logs, metrics and Container Insights. Fluent Bit for log shipping.</p></div>
+        <div><h3>Security and Linux</h3><p>Least-privilege IAM, security groups, secrets management, server hardening and Linux administration.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="background" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Background</h2>
+      </div>
+      <div class="bg-grid">
+        <p>I came to cloud engineering from geology, which taught me to read complex systems layer by layer and to record what I find. I bring the same habits to infrastructure: understand the foundation first, write it down, and make the result something another engineer can reproduce.</p>
+        <ol class="timeline" reversed>
+          <li><time>2026</time><h3>Cloud Engineering programme</h3><p>AltSchool Africa, one-year certificate</p></li>
+          <li><time>2023</time><h3>Backend Engineering programme</h3><p>AltSchool Africa, one-year certificate</p></li>
+          <li><time>2022</time><h3>Software development training</h3><p>Zuri</p></li>
+          <li><time>2021</time><h3>BSc Geology</h3><p>University of Jos</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Looking for a cloud or DevOps engineer?</h2>
+      <p>I'm based in Jos, Nigeria, and open to remote and on-site roles and internships. Email is the quickest way to reach me.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:decypherone@gmail.com">Email decypherone@gmail.com</a>
+        <a class="btn ghost" href="https://github.com/Decypher1" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/martinsumekwe" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Martins Umekwe</span>
+    <span>Built by hand, hosted on GitHub Pages</span>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
 </html>
